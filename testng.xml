@@ -3,11 +3,19 @@
 
 <suite name="SauceDemo Suite" parallel="none">
 
-    <test name="Data Driven Login Testing"
-          preserve-order="true">
+    <test name="test1" preserve-order="true">
 
         <classes>
-            <class name="testphase.logintest"/>
+            <class name="annot_tests.c1"></class>
+            <class name="annot_tests.C3"></class>
+        </classes>
+
+    </test>
+    <test name="test2" preserve-order="true">
+
+        <classes>
+                <class name="annot_tests.c2"></class>
+                <class name="annot_tests.C3"></class>
         </classes>
 
     </test>
